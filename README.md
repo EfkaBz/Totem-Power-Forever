@@ -13,6 +13,17 @@
   <a href="#english">English</a> · <a href="#français">Français</a>
 </p>
 
+<p align="center">
+  <img src="screenshots/totem_power_animated.gif" alt="Totem Power Forever" width="864">
+</p>
+
+<p align="center">
+  <img src="screenshots/02_assignments.jpg" alt="Assignments" width="49%">
+  <img src="screenshots/03_auto_assign.jpg" alt="Auto-assign" width="49%">
+  <img src="screenshots/04_totem_bar.jpg" alt="Totem bar" width="49%">
+  <img src="screenshots/01_banner.jpg" alt="Totem Power Forever" width="49%">
+</p>
+
 ## English
 
 Totem Power Forever gives every shaman of the group one totem per element (Earth, Fire, Water, Air) and keeps everyone in step. The raid leader sees who drops what and whether it is down, and each shaman gets a totem bar that drops their totems in one click.
