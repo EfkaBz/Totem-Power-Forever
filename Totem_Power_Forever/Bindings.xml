@@ -1,0 +1,8 @@
+<Bindings>
+  <Binding name="CLICK TotemPowerForeverDropAll:LeftButton" header="TOTEMPOWERFOREVER" category="ADDONS"/>
+  <Binding name="CLICK TotemPowerForeverBarButton1:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK TotemPowerForeverBarButton2:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK TotemPowerForeverBarButton3:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK TotemPowerForeverBarButton4:LeftButton" category="ADDONS"/>
+  <Binding name="CLICK TotemPowerForeverRecall:LeftButton" category="ADDONS"/>
+</Bindings>

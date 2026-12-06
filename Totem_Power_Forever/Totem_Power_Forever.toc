@@ -1,0 +1,34 @@
+## Interface: 11508, 11509, 11601, 16001
+## Title: Totem Power (Forever)
+## Notes: Totem assignments for the raid's shamans, like PallyPower for blessings, with a one-click totem bar
+## Notes-frFR: Assignation des totems des chamans du raid, comme PallyPower pour les bénédictions, avec une barre de totems en un clic
+## Author: Daeler
+## Version: 1.0.0
+## IconTexture: Interface\AddOns\Totem_Power_Forever\adds\icon
+## X-Category: Raid
+## Category: Daeler Addons
+## SavedVariables: TotemPowerForeverGlobal
+## SavedVariablesPerCharacter: TotemPowerForeverDB
+
+# Libraries
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+# Localization
+Locales\Locales.lua
+Locales\frFR.lua
+
+# Core
+Core\Skin.lua
+Core\Totems.lua
+Core\Core.lua
+
+# Modules
+Modules\Sync.lua
+Modules\Bar.lua
+Modules\Options.lua
+Modules\Window.lua
+Modules\Minimap.lua
+Modules\Version.lua
